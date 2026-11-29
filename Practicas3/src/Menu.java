@@ -9,7 +9,7 @@ public class Menu {
         ListaO listaCircular = new ListaO();
         ListaOListaO listaDobleCircular = new ListaOListaO();
         Arboles arbol = new Arboles();
-        int opcionPrincipal;
+        int OP_RobertoR;
         do {
             System.out.println("==========================================");
             System.out.println("          ESTRUCTURAS DE DATOS");
@@ -17,8 +17,8 @@ public class Menu {
             System.out.println("1. Estaticas");
             System.out.println("2. Dinamicas");
             System.out.println("0. Salir");
-            opcionPrincipal = leerEntero(rkrf, "Seleccione una opcion: "); 
-            switch (opcionPrincipal) {
+            OP_RobertoR = leerEntero(rkrf, "Seleccione una opcion: "); 
+            switch (OP_RobertoR) {
                 case 1:
                     menuE(rkrf);
                     break;
@@ -31,7 +31,7 @@ public class Menu {
                 default:
                     System.out.println("Opcion no valida.");
             }
-        } while (opcionPrincipal != 0);
+        } while (OP_RobertoR != 0);
         rkrf.close();
     }
     private static void menuE(Scanner rkrf) {
